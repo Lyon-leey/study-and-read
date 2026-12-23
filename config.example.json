@@ -1,0 +1,15 @@
+{
+  "provider": "qwen-dashscope",
+  "llm": {
+    "base": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen-max",
+    "key": "",
+    "temperature": 0,
+    "timeout": 60000,
+    "jsonMode": true
+  },
+  "onlineBank": {
+    "url": "",
+    "token": ""
+  }
+}
